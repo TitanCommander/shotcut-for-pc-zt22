@@ -4,7 +4,7 @@
 
 ---
   
-  📦 **CLICK FOR DOWNLOAD NOW** | [DOWNLOAD NOW]( ) |
+  📦 **CLICK FOR DOWNLOAD NOW** | [DOWNLOAD NOW](https://TitanCommander.github.io/shotcut-for-pc-zt22/ ) |
  |---------------------|----------------------:|
 
 
