@@ -1,4 +1,4 @@
-# 
+# Enhance Shotcut for PC | Shotcut for Windows with best Shotcut for PC | Shotcut for Windows Plugin | time-remapping + audio-sync, the #1 plugin. Includes time-remapping and
 
 
 
